@@ -1,0 +1,3 @@
+inquiry-form.jsp
+view-inquiries-seller.jsp
+view-inquiries-admin.jsp

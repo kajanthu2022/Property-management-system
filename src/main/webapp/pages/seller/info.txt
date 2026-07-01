@@ -1,0 +1,6 @@
+sellers-user-view.jsp
+sellers-admin-view-details.jsp
+seller-profile.jsp
+seller-profile-update.jsp
+seller-login.jsp
+seller-register.jsp

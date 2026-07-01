@@ -1,0 +1,183 @@
+
+
+/* Body and container */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('../images/register.jpg'); /* Adjust the path as needed */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+
+.comment-form-container {
+    background: white;
+    max-width: 520px;
+    margin: 40px auto 60px auto;
+    padding: 30px 35px 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* Header */
+.review-system-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.review-system-header h1 {
+    font-size: 28px;
+    font-weight: 900;
+    color: #2ecc71;
+    letter-spacing: 1.5px;
+}
+
+/* Property Title */
+.property-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.property-title h3 {
+    font-weight: 700;
+    font-size: 20px;
+    color: #333;
+}
+
+.property-title span {
+    color: #2ecc71;
+    font-style: italic;
+}
+
+/* Form heading */
+.comment-form-container h2 {
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+/* Labels and Inputs */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #555;
+    margin-top: 15px;
+}
+
+input[type="text"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+input[type="text"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2ecc71;
+    box-shadow: 0 0 6px #2ecc71aa;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+/* Submit Button */
+input[type="submit"] {
+    margin-top: 30px;
+    background: #2ecc71;
+    border: none;
+    color: #fff;
+    font-weight: 700;
+    padding: 14px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #2ecc71aa;
+    transition: background-color 0.25s ease;
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background: #27ae60;
+}
+
+/* Rating Stars RTL */
+.rating {
+    direction: rtl;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.rating input[type="radio"] {
+    display: none;
+}
+
+.rating label {
+    font-size: 32px;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Default glowing checked stars */
+.rating input[type="radio"]:checked ~ label {
+    color: gold;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.9);
+}
+
+/* Hover effect */
+.rating label:hover,
+.rating label:hover ~ label {
+    color: gold;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.9);
+}
+
+/* Back button */
+.back-container {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.back-btn {
+    color: white;
+    background-color: #2ecc71;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 16px;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    display: inline-block;
+    box-shadow: 0 5px 15px #2ecc71aa;
+}
+
+.back-btn:hover {
+    background-color: #27ae60;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .comment-form-container {
+        margin: 20px 15px 40px 15px;
+        padding: 25px 20px 30px 20px;
+    }
+
+    .rating label {
+        font-size: 28px;
+        width: 35px;
+    }
+}

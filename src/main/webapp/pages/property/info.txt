@@ -1,0 +1,4 @@
+property-add-form.jsp
+property-view-user.jsp
+property-view-seller.jsp
+property-edit.jsp
